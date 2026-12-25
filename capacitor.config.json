@@ -1,0 +1,8 @@
+{
+  "appId": "id.robinstore.anatomipromptnx",
+  "appName": "Anatomi Prompt Studio NX",
+  "webDir": "nx-web",
+  "server": {
+    "androidScheme": "https"
+  }
+}
